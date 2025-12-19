@@ -1,0 +1,25 @@
+ALTER TABLE chan_posts
+DROP COLUMN toxicityscore,
+DROP COLUMN severetoxicityscore,
+DROP COLUMN insultscore,
+DROP COLUMN profanityscore,
+DROP COLUMN identityattackscore,
+DROP COLUMN threatscore,
+DROP COLUMN unsubstantialscore,
+DROP COLUMN toxicityall,
+DROP COLUMN toxicitymeasuredat,
+DROP COLUMN queued_at;
+
+
+
+ALTER TABLE reddit_posts
+DROP COLUMN toxicityscore,
+DROP COLUMN severetoxicityscore,
+DROP COLUMN insultscore,
+DROP COLUMN profanityscore,
+DROP COLUMN identityattackscore,
+DROP COLUMN threatscore,
+DROP COLUMN unsubstantialscore,
+DROP COLUMN toxicityall,
+DROP COLUMN toxicitymeasuredat,
+DROP COLUMN queued_at;
